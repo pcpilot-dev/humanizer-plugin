@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0.0",
+  "name": "humanizer",
+  "display_name": "Humanizer (DE/EN Anti-KI-Prüfer & Schreiber)",
+  "version": "2.0.0",
+  "description": "Erkennt KI-Textmuster (klassisch & 2025/2026), schreibt KI-Texte ohne Fake-Mündlichkeit menschlich um und hilft, neue Texte von Grund auf frei von KI-Anschein zu verfassen. Kombiniert einen deterministischen Python-Scanner (0 Dependencies) mit semantischer Analyse (DE & EN).",
+  "skills": [
+    "skills/humanizer"
+  ]
+}
